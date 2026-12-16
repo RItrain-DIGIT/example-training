@@ -15,4 +15,4 @@ Use the `./training.sh` script to build or serve:
   http://localhost:8128
 
 For the tutorial of creating a training, see the [training-builder
-README](./training-builder/README.md).
+README](https://github.com/RItrain-DIGIT/training-builder/blob/main/README.md).
