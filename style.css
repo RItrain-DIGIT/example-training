@@ -1,0 +1,14 @@
+:root {
+  --training-primary-text: #17314b;
+  --training-accent: #0069a8;
+  --training-link: #0069a8;
+  --training-hover: #eef6fb;
+  --training-border: #d3e2ed;
+  --training-background: #fff;
+  --training-body: #263746;
+  --training-muted: #607487;
+  --training-selected: #e4f1f8;
+  --training-border-strong: #9db9cc;
+  --training-complete: #0876b5;
+  --training-focus: #ee9200;
+}

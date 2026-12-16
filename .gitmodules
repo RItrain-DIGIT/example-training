@@ -1,0 +1,3 @@
+[submodule "training-builder"]
+	path = training-builder
+	url = https://github.com/RItrain-DIGIT/training-builder.git
